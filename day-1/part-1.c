@@ -57,19 +57,14 @@ int main(void) {
 
   // sorting by frequency (value)
   //   - descending (first part)
-  //   - ascending (second part)
   struct Pair *sorted_numbers = NULL;
   for (int i = 0; i < hmlen(numbers_freq); i++) {
     struct Pair p = {numbers_freq[i].key, numbers_freq[i].value};
     arrput(sorted_numbers, p);
   }
   // if most common
-  // qsort(sorted_numbers, arrlen(sorted_numbers), sizeof(struct Pair),
-  // cmp_freq_desc);
-  //
-  // if less common
   qsort(sorted_numbers, arrlen(sorted_numbers), sizeof(struct Pair),
-        cmp_freq_asc);
+  cmp_freq_desc);
 
   // then get top 3 and multiplied them
   long results = 1;
