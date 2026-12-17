@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #define STB_DS_IMPLEMENTATION
-#include "stb_ds.h"
+#include "../include/stb_ds.h"
 
 #define MAX_NUMBERS 3000
 

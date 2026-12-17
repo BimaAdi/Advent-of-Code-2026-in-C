@@ -2,7 +2,7 @@
 #include <stdbool.h>
 #include <stdio.h>
 #define STB_DS_IMPLEMENTATION
-#include "stb_ds.h"
+#include "../include/stb_ds.h"
 
 char waypoint[6] = {'r', 'o', 'y', 'g', 'b', 'v'};
 
