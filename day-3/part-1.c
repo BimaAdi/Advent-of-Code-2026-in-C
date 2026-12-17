@@ -73,5 +73,9 @@ int main(void) {
   }
 
   printf("%d\n", num_of_square);
+
+  // free everything
+  fclose(fptr);
+  arrfree(grid);
   return 0;
 }
